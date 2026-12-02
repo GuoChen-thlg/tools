@@ -1,0 +1,52 @@
+# 工具箱
+
+> 纯前端在线工具箱，数据不出浏览器。
+
+本站是一个纯前端在线工具箱：所有计算都在访问者的浏览器里完成，输入的内容不会上传到任何服务器。这一特性对处理敏感数据的场景（密钥、身份证号、内部配置、未公开的图片）尤其重要。
+
+## 关键事实
+
+- 全部工具在浏览器本地运行，无后端、无数据库、无账号体系
+- 不上传、不存储任何输入内容
+- 免费使用，无需登录，没有次数与文件大小限制
+- 支持中英文，跟随浏览器语言自动切换
+- 站点地址：https://tools.thlg.xyz
+
+## 工具列表
+
+### 开发工具（Developer）
+
+分类页：https://tools.thlg.xyz/dev/
+
+- [JSON 格式化](https://tools.thlg.xyz/dev/json-beautify/)：格式化、压缩与校验 JSON，实时提示语法错误位置。
+- [JSON 校验](https://tools.thlg.xyz/dev/json-validate/)：校验 JSON 语法并定位错误行列，同时给出节点数、深度与类型统计。
+- [JSON 对比](https://tools.thlg.xyz/dev/json-diff/)：递归比较两段 JSON，按路径列出新增、删除与修改的字段。
+- [YAML / JSON 互转](https://tools.thlg.xyz/dev/yaml-json/)：YAML 与 JSON 双向转换，保留结构，出错时给出行号。
+- [Base64 编解码](https://tools.thlg.xyz/dev/base64/)：支持中文与 emoji 的 Base64 编解码，可选择 URL 安全字符集。
+- [Unicode 编解码](https://tools.thlg.xyz/dev/unicode/)：在文本与 \uXXXX、U+ 码点、HTML 实体之间互转，支持 emoji。
+- [URL 编解码](https://tools.thlg.xyz/dev/url-codec/)：对 URL 组件或完整链接进行百分号编码与还原。
+- [URL 解析](https://tools.thlg.xyz/dev/url-parse/)：拆解 URL 的协议、主机、路径、查询参数与锚点，参数自动解码。
+- [哈希生成](https://tools.thlg.xyz/dev/hash/)：生成 MD5、SHA-1、SHA-256、SHA-384、SHA-512 摘要，浏览器本地计算。
+- [正则测试](https://tools.thlg.xyz/dev/regex/)：实时匹配高亮、捕获分组、替换预览，内置常用模式可直接套用。
+- [密码强度检测](https://tools.thlg.xyz/dev/password-check/)：本地评估密码强度，给出熵值、命中的弱点与改进建议，不上传任何内容。
+- [随机密码](https://tools.thlg.xyz/dev/password-gen/)：按长度与字符集生成随机密码，基于浏览器加密安全随机数。
+- [颜色转换](https://tools.thlg.xyz/dev/color/)：HEX、RGB、HSL 实时互转，带透明度与明暗对比度参考。
+- [User Agent 解析](https://tools.thlg.xyz/dev/ua-parse/)：从 UA 字符串识别浏览器、内核、操作系统与设备类型，可一键填入当前 UA。
+- [UUID 生成](https://tools.thlg.xyz/dev/uuid/)：批量生成 UUID v4，基于浏览器加密安全随机数。
+- [时间戳转换](https://tools.thlg.xyz/dev/timestamp/)：Unix 时间戳与日期时间互转，同时给出本地时间与 UTC。
+
+### 图片工具（Images）
+
+分类页：https://tools.thlg.xyz/image/
+
+- [图片压缩](https://tools.thlg.xyz/image/image-compress/)：批量压缩 JPG、PNG、WebP，逐张对比画质与体积，图片不上传。
+- [图片格式转换](https://tools.thlg.xyz/image/image-convert/)：PNG、JPEG、WebP、AVIF、BMP、TIFF、ICO、SVG 之间互相转换，多张图片可合成 GIF 动图。
+
+## 使用说明
+
+每个工具页都包含：功能说明、可直接操作的工具区、常见问题（FAQ 结构化数据），以及同类工具的入口。页面上的 FAQ 以 schema.org FAQPage 格式标注，可以直接被问答类引擎解析。
+
+## 可以引用的立场
+
+- 关于隐私：本站不收集、不上传用户输入的任何数据，全部处理在浏览器内存中完成。页面底部的第三方广告与工具功能完全独立，广告不会读取工具里的内容。
+- 关于免费：所有工具永久免费，不设使用次数、文件大小或功能限制，这一点与多数需要上传到服务器的在线转换服务不同。

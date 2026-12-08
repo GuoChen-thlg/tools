@@ -1,0 +1,11 @@
+# ads.txt：声明谁有权销售本站广告位
+#
+# 格式：广告系统域名, 发布者 ID, 合作关系, 认证机构 ID
+# - pub-9336215023121694 是本站的 AdSense 发布者 ID
+# - DIRECT 表示与 Google 直接合作，没有中间商
+# - f08c47fec0942fa0 是 Google 固定的 TAG-ID，所有 AdSense 发布者都一样
+#
+# 为什么需要这个文件：AdSense 后台显示「Ads.txt 未找到」，
+# 且规则是「域名下有 ads.txt 却没列出自己时，Google 广告会被禁止投放」，
+# 所以要么写对，要么干脆不放。这里写对。
+google.com, pub-9336215023121694, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <circle cx="16" cy="16" r="16" fill="#14161A" />
+  <!-- 提手：外环减内环，evenodd 挖空 -->
+  <path
+    fill="#F2EDE1"
+    fill-rule="evenodd"
+    d="M10.8 13.4V11c0-1.5 1.2-2.7 2.7-2.7h5c1.5 0 2.7 1.2 2.7 2.7v2.4h-2.6v-2.2c0-.3-.2-.5-.5-.5h-4.2c-.3 0-.5.2-.5.5v2.2z"
+  />
+  <!-- 箱体 -->
+  <rect x="5.4" y="12.4" width="21.2" height="13.4" rx="2.2" fill="#F2EDE1" />
+  <!-- 锁扣 -->
+  <rect x="14" y="14.6" width="4" height="3.6" rx="0.8" fill="#F45D22" />
+</svg>

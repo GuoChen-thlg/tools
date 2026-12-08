@@ -1,0 +1,5 @@
+:HL["/_next/static/css/a47701dc9c1ec478.css","style"]
+:HL["/icon.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":64,"c":"$Q2"}]]
+0:{"b":"xK22F0anIvhLDaERU8xMM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

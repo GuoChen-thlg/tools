@@ -1,0 +1,8 @@
+# 新建 Issue 时展示的分类入口。
+# 放在 .github/ISSUE_TEMPLATE/config.yml 才会被 GitHub 读取，
+# 部署脚本会把本目录整体复制到 out/.github/ISSUE_TEMPLATE/。
+blank_issues_enabled: false
+contact_links:
+  - name: 先看看常见问题 / Check the FAQ first
+    url: https://tools.thlg.xyz/
+    about: 每个工具页底部都有常见问题，很多疑问在那里已经有答案了。 / Most tool pages answer common questions at the bottom.
